@@ -45,6 +45,7 @@ payload:
   - DOMAIN-SUFFIX,static.rust-lang.org
   - DOMAIN-SUFFIX,cache.ruby-lang.org
 ##登dua郎
+  - DOMAIN-SUFFIX,avlang.com
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,hjw01.com
   - DOMAIN-SUFFIX,njav.tv
